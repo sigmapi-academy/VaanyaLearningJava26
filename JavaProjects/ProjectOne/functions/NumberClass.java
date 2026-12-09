@@ -4,11 +4,17 @@ package functions;
 /**
  * Write a description of class NumberClass here.
  *
- * @author (your name)
- * @version (a version number or a date)
+ * @author (Satyender)
+ * @version (1.0)
  */
 public class NumberClass
 {
+    /**
+     * isPrime() method returns a boolean value.<br>
+     * It return true when the num is prime otherwise false.
+     * @param num int Enter any integer value
+     * @return boolean
+     */
     public static boolean isPrime(int num){
         int d;
         if(num > 2 && num % 2 == 0 ||(num == 1)){
@@ -41,5 +47,17 @@ public class NumberClass
     
     public static int lcm(int x, int y) {
         return (x*y)/hcf(x,y);
+    }
+    
+    private static void greet(String name){
+        System.out.print("\nHello! " + name);
+    }
+    
+    protected static int add(int x, int y){
+        return x + y;
+    }
+    
+    static int multiply(int a, int b){
+        return a * b;
     }
 }

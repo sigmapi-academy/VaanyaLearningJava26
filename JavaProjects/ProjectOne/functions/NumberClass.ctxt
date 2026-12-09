@@ -1,13 +1,20 @@
 #BlueJ class context
-#Wed Dec 02 08:21:24 IST 2026
+#Wed Dec 09 08:04:04 IST 2026
 comment0.target=NumberClass
-comment0.text=\r\n Write a description of class NumberClass here.\r\n\r\n @author (your name)\r\n @version (a version number or a date)\r\n
+comment0.text=\r\n Write a description of class NumberClass here.\r\n\r\n @author (Satyender)\r\n @version (1.0)\r\n
 comment1.params=num
 comment1.target=boolean isPrime(int)
+comment1.text=\r\n isPrime() method returns a boolean value.<br>\r\n It return true when the num is prime otherwise false.\r\n @param num int Enter any integer value\r\n @return boolean\r\n
 comment2.params=x y
 comment2.target=int hcf(int, int)
 comment3.params=x y
 comment3.target=boolean iscoprime(int, int)
 comment4.params=x y
 comment4.target=int lcm(int, int)
-numComments=5
+comment5.params=name
+comment5.target=void greet(java.lang.String)
+comment6.params=x y
+comment6.target=int add(int, int)
+comment7.params=a b
+comment7.target=int multiply(int, int)
+numComments=8
