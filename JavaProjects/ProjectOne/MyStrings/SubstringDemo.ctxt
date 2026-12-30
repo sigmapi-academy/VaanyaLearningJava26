@@ -1,0 +1,16 @@
+#BlueJ class context
+#Wed Dec 30 08:45:05 IST 2026
+comment0.target=SubstringDemo
+comment0.text=\r\n Write a description of class SubstringDemo here.\r\n\r\n @author (your name)\r\n @version (a version number or a date)\r\n
+comment1.params=args
+comment1.target=void main(java.lang.String[])
+comment2.params=str si ei
+comment2.target=java.lang.String mySubString(java.lang.String, int, int)
+comment2.text=\r\n @param str String Enter any string\r\n @param si int Enter valid start index\r\n @param ei int Enter valid end index\r\n
+comment3.params=str
+comment3.target=void splittingString(java.lang.String)
+comment3.text=\r\n @param str String Enter any string \r\n
+comment4.params=str limit
+comment4.target=void splittingStringWithLimits(java.lang.String, int)
+comment4.text=\r\n @param str String Enter any string \r\n @param limit int Enter the limit of split\r\n
+numComments=5

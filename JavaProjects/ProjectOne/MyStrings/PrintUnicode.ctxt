@@ -1,0 +1,8 @@
+#BlueJ class context
+#Wed Dec 30 07:55:19 IST 2026
+comment0.target=PrintUnicode
+comment0.text=\r\n Write a description of class PrintUnicode here.\r\n\r\n @author (your name)\r\n @version (a version number or a date)\r\n
+comment1.params=str
+comment1.target=void printUnicodeValuesOfString(java.lang.String)
+comment2.target=java.lang.String GenerateSmallCaseAlphabets()
+numComments=3
